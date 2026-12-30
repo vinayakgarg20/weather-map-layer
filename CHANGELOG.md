@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.2](https://github.com/open-meteo/weather-map-layer/compare/v0.4.1...v0.4.2) (2026-12-30)
+
+
+### Bug Fixes
+
+* improvement to color scale for 5 air quality variables ([#441](https://github.com/open-meteo/weather-map-layer/issues/441)) ([649778d](https://github.com/open-meteo/weather-map-layer/commit/649778d7fde28dcaba4677d69b7cd4e28859806b))
+* span the blended colour lookup up to the last band centre ([#442](https://github.com/open-meteo/weather-map-layer/issues/442)) ([a3f15ba](https://github.com/open-meteo/weather-map-layer/commit/a3f15ba8cc6d334a7f8208afe4653b79d1b87b76))
+
 ## [0.4.1](https://github.com/open-meteo/weather-map-layer/compare/v0.4.0...v0.4.1) (2026-12-29)
 
 
